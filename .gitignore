@@ -1,0 +1,103 @@
+
+# ===========================================
+# IV_SPECIAL - GITIGNORE
+# ===========================================
+
+# Python
+# ===========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual Environments
+# ===========================================
+.venv/
+venv/
+env/
+ENV/
+
+# Build / Distribution
+# ===========================================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing
+# ===========================================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# IDE
+# ===========================================
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating System
+# ===========================================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+# ===========================================
+logs/
+*.log
+
+# Downloaded / Generated Data
+# ===========================================
+data/master/
+data/raw/
+output/
+outputs/
+reports/
+charts/
+
+# Keep symbol lists
+!data/symbols/
+!data/symbols/*.json
+
+# Model Artifacts
+# ===========================================
+*.joblib
+*.pkl
+*.pickle
+*.model
+*.pt
+*.pth
+*.onnx
+
+# Database Files
+# ===========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials / Secrets
+# ===========================================
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+token.json
+*.pem
+*.key
+
+# Temporary Files
+# ===========================================
+*.tmp
+*.bak
+*.swp
+*.swo
+*.old
+
+# Jupyter
+# ===========================================
+.ipynb_checkpoints/
